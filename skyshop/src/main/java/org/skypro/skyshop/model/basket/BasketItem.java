@@ -18,4 +18,9 @@ public final class BasketItem {
     public int getCount() {
         return count;
     }
+
+    @Override
+    public String toString() {
+        return product + ", " + count + " шт.";
+    }
 }

@@ -18,4 +18,9 @@ public final class UserBasket {
     public List<BasketItem> getUserBasket() {
         return basketItems;
     }
+
+    @Override
+    public String toString() {
+        return "Сумма корзины: " + total + " " + basketItems;
+    }
 }
