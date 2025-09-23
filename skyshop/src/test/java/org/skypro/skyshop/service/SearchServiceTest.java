@@ -47,4 +47,5 @@ public class SearchServiceTest {
         List<Searchable> result = searchService.search("Сахар");
         Assertions.assertEquals(Collections.singletonList(s), result);
     }
+
 }
